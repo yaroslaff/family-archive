@@ -446,6 +446,18 @@
 2 SOUR @S8@
 3 QUAY 1
 1 EVEN
+2 TYPE Начало службы в Красной армии
+2 DATE 1938
+2 PLAC Крутинский РВК
+2 NOTE По приказу о награждении. Вероятно, Крутихинский район Алтайского края.
+2 SOUR @S16@
+3 QUAY 3
+1 OCCU Авиационный моторист
+2 DATE 1945
+2 NOTE 2-я эскадрилья 10-го дальнебомбардировочного авиаполка.
+2 SOUR @S16@
+3 QUAY 3
+1 EVEN
 2 TYPE Призыв
 2 DATE JUL 1941
 2 PLAC Шмаковский РВК, Уссурийская область
@@ -455,6 +467,13 @@
 2 TYPE Служба в 10-м дальнебомбардировочном авиаполку
 2 NOTE Старший сержант. 33-я бомбардировочная авиадивизия, 9-я воздушная армия, 1-й Дальневосточный фронт.
 2 SOUR @S14@
+3 QUAY 3
+1 EVEN
+2 TYPE Медаль «За боевые заслуги»
+2 DATE 12 SEP 1945
+2 NOTE Приказ № 81/н: за отличную подготовку материальной части; самолет совершил 6 успешных боевых вылетов
+3 CONC  без единого отказа.
+2 SOUR @S16@
 3 QUAY 3
 1 EVEN
 2 TYPE Орден Отечественной войны II степени
@@ -1224,6 +1243,10 @@
 1 TITL Юбилейная картотека награждений, ЦАМО, шкаф 38, ящик 4
 1 NOTE Память народа: https://pamyat-naroda.ru/heroes/podvig-chelovek_yubileinaya_kartoteka1512264530/
 1 OBJE @M15@
+0 @S16@ SOUR
+1 TITL Приказ № 81/н от 12.09.1945, 10 бап 33 бад 19 бак
+1 NOTE Память народа: https://pamyat-naroda.ru/heroes/podvig-chelovek_nagrazhdenie150687612/
+1 OBJE @M16@
 0 @M1@ OBJE
 1 FILE content/post/polyakov-fs/polyakov-fs2.jpeg
 2 FORM jpeg
@@ -1284,4 +1307,8 @@
 1 FILE content/post/maletin-af/orden-1987.png
 2 FORM png
 2 TITL Орден Отечественной войны II степени
+0 @M16@ OBJE
+1 FILE content/post/maletin-af/prikaz-1945.png
+2 FORM png
+2 TITL Строка приказа о награждении
 0 TRLR
