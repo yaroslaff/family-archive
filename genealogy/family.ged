@@ -1,0 +1,1254 @@
+0 HEAD
+1 SOUR family-archive
+1 SUBM @U1@
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 LANG Russian
+0 @U1@ SUBM
+1 NAME Семейный архив Поляковых
+0 @I1@ INDI
+1 RESN privacy
+1 NAME Станислав Николаевич /Поляков/
+2 GIVN Станислав Николаевич
+2 SURN Поляков
+2 SOUR @S6@
+3 QUAY 1
+2 SOUR @S11@
+3 QUAY 1
+1 SEX M
+1 BIRT
+2 DATE BEF 1958
+2 NOTE Дата неизвестна; со слов сына, немного старше жены (1958 г.р.).
+1 FAMC @F2@
+1 FAMS @F1@
+0 @I2@ INDI
+1 NAME Антонина Андреевна /Малетина/
+2 GIVN Антонина Андреевна
+2 SURN Малетина
+2 SOUR @S8@
+3 QUAY 1
+2 SOUR @S11@
+3 QUAY 1
+1 NAME Антонина Андреевна /Полякова/
+2 TYPE married
+2 GIVN Антонина Андреевна
+2 SURN Полякова
+1 SEX F
+1 BIRT
+2 DATE 14 AUG 1958
+2 SOUR @S11@
+3 QUAY 1
+1 DEAT
+2 DATE 2 AUG 2023
+2 SOUR @S11@
+3 QUAY 1
+1 RESI
+2 PLAC Барнаул; Кемерово; Новосибирск
+2 SOUR @S11@
+3 QUAY 1
+1 FAMC @F8@
+1 FAMS @F1@
+1 NOTE Записала родословную и создала фотоархив.
+0 @I3@ INDI
+1 NAME Николай Фёдорович /Поляков/
+2 GIVN Николай Фёдорович
+2 SURN Поляков
+2 SOUR @S5@
+3 QUAY 3
+2 SOUR @S11@
+3 QUAY 1
+1 SEX M
+1 BIRT
+2 DATE 5 MAY 1923
+2 PLAC с. Арбузовка, Павловский район, Алтайский край
+2 NOTE В справке о составе семьи на октябрь 1937 г. указан возраст 12 лет, а по этой дате ему было 14.
+2 SOUR @S5@
+3 QUAY 3
+1 OCCU Финансовый работник, ревизор
+2 SOUR @S11@
+3 QUAY 1
+1 RESI
+2 DATE 1992
+2 PLAC Барнаул, Алтайский край
+2 SOUR @S3@
+3 QUAY 3
+1 EVEN
+2 TYPE Признан пострадавшим от политических репрессий
+2 DATE AUG 1995
+2 SOUR @S5@
+3 QUAY 3
+1 FAMC @F3@
+1 FAMS @F2@
+1 NOTE Начальник горфинотдела Бийска, затем в финансовом управлении крайисполкома и в ревизионном управлении в Барнауле. Автор стихотворения «Бюджет Родины». Дата смерти неизвестна; в авг
+2 CONC усте 1995 г. на его имя выдана справка.
+0 @I4@ INDI
+1 NAME Слава Михайловна /Зорина/
+2 GIVN Слава Михайловна
+2 SURN Зорина
+2 SOUR @S11@
+3 QUAY 1
+1 NAME Слава Михайловна /Полякова/
+2 TYPE married
+2 GIVN Слава Михайловна
+2 SURN Полякова
+1 SEX F
+1 FAMC @F4@
+1 FAMS @F2@
+1 NOTE Даты жизни неизвестны.
+0 @I5@ INDI
+1 NAME Фёдор Семёнович /Поляков/
+2 GIVN Фёдор Семёнович
+2 SURN Поляков
+2 SOUR @S1@
+3 QUAY 3
+2 SOUR @S3@
+3 QUAY 3
+1 SEX M
+1 BIRT
+2 DATE 1883
+2 PLAC пос. Барнаульский, Томская губерния
+2 SOUR @S1@
+3 QUAY 3
+2 SOUR @S3@
+3 QUAY 3
+1 OCCU Колхозник колхоза «Красный Луч»
+2 DATE 1937
+2 PLAC с. Арбузовка, Павловский район, Алтайский край
+2 SOUR @S1@
+3 QUAY 3
+2 SOUR @S3@
+3 QUAY 3
+1 EVEN
+2 TYPE Арест
+2 DATE 3 OCT 1937
+2 PLAC с. Арбузовка, Павловский район, Алтайский край
+2 NOTE Арестован Павловским РО НКВД за якобы антисоветскую агитацию.
+2 SOUR @S1@
+3 QUAY 3
+2 SOUR @S3@
+3 QUAY 3
+1 EVEN
+2 TYPE Приговор
+2 DATE 31 OCT 1937
+2 NOTE Тройка УНКВД по Алтайскому краю, ст. 58-10 УК РСФСР: 10 лет лишения свободы и 5 лет поражения в правах.
+2 SOUR @S1@
+3 QUAY 3
+2 SOUR @S3@
+3 QUAY 3
+1 DEAT
+2 DATE 13 JUN 1942
+2 PLAC лагерь, с. Асино, Новосибирская область
+2 NOTE Причина смерти и место захоронения не указаны. Ныне Асино в Томской области.
+2 SOUR @S3@
+3 QUAY 3
+1 EVEN
+2 TYPE Реабилитация
+2 DATE 16 MAR 1959
+2 NOTE Президиум Алтайского краевого суда; дело прекращено за недоказанностью обвинения.
+2 SOUR @S1@
+3 QUAY 3
+2 SOUR @S3@
+3 QUAY 3
+1 FAMS @F3@
+0 @I6@ INDI
+1 NAME Надежда Семёновна //
+2 GIVN Надежда Семёновна
+2 SOUR @S4@
+3 QUAY 3
+1 NAME Надежда Семёновна /Полякова/
+2 TYPE married
+2 GIVN Надежда Семёновна
+2 SURN Полякова
+1 SEX F
+1 BIRT
+2 DATE CAL 1881
+2 NOTE Рассчитано: 56 лет на 3 октября 1937 г.
+2 SOUR @S4@
+3 QUAY 3
+1 FAMS @F3@
+1 NOTE Девичья фамилия неизвестна.
+0 @I7@ INDI
+1 NAME Иван Фёдорович /Поляков/
+2 GIVN Иван Фёдорович
+2 SURN Поляков
+2 SOUR @S4@
+3 QUAY 3
+1 SEX M
+1 BIRT
+2 DATE CAL 1916
+2 NOTE Рассчитано: возраст 21 лет на 3 октября 1937 г.
+2 SOUR @S4@
+3 QUAY 3
+1 FAMC @F3@
+0 @I8@ INDI
+1 NAME Михаил Фёдорович /Поляков/
+2 GIVN Михаил Фёдорович
+2 SURN Поляков
+2 SOUR @S4@
+3 QUAY 3
+1 SEX M
+1 BIRT
+2 DATE CAL 1919
+2 NOTE Рассчитано: возраст 18 лет на 3 октября 1937 г.
+2 SOUR @S4@
+3 QUAY 3
+1 FAMC @F3@
+0 @I9@ INDI
+1 NAME Екатерина Фёдоровна /Полякова/
+2 GIVN Екатерина Фёдоровна
+2 SURN Полякова
+2 SOUR @S4@
+3 QUAY 3
+1 SEX F
+1 BIRT
+2 DATE CAL 1919
+2 NOTE Рассчитано: возраст 18 лет на 3 октября 1937 г.
+2 SOUR @S4@
+3 QUAY 3
+1 FAMC @F3@
+0 @I10@ INDI
+1 NAME Дарья Фёдоровна /Полякова/
+2 GIVN Дарья Фёдоровна
+2 SURN Полякова
+2 SOUR @S4@
+3 QUAY 3
+1 SEX F
+1 BIRT
+2 DATE CAL 1921
+2 NOTE Рассчитано: возраст 16 лет на 3 октября 1937 г.
+2 SOUR @S4@
+3 QUAY 3
+1 FAMC @F3@
+0 @I11@ INDI
+1 RESN privacy
+1 NAME Василий Фёдорович /Поляков/
+2 GIVN Василий Фёдорович
+2 SURN Поляков
+2 SOUR @S4@
+3 QUAY 3
+1 SEX M
+1 BIRT
+2 DATE CAL 1927
+2 NOTE Рассчитано: возраст 10 лет на 3 октября 1937 г.
+2 SOUR @S4@
+3 QUAY 3
+1 FAMC @F3@
+0 @I12@ INDI
+1 NAME Михаил Алексеевич /Зорин/
+2 GIVN Михаил Алексеевич
+2 SURN Зорин
+2 SOUR @S6@
+3 QUAY 1
+1 SEX M
+1 BIRT
+2 DATE EST 1885
+2 NOTE Год сомнителен: в рукописи тот же год указан для тёщи, Анны Васильевны.
+2 SOUR @S6@
+3 QUAY 1
+1 DEAT
+2 DATE EST 1943
+2 PLAC г. Артёмовск (Бахмут), Сталинская область
+2 NOTE Год и место в рукописи со знаком вопроса.
+2 SOUR @S6@
+3 QUAY 1
+1 FAMS @F4@
+0 @I13@ INDI
+1 NAME Лидия Николаевна /Герасимова/
+2 GIVN Лидия Николаевна
+2 SURN Герасимова
+2 SOUR @S9@
+3 QUAY 2
+2 SOUR @S10@
+3 QUAY 3
+1 NAME Лидия Николаевна /Зорина/
+2 TYPE married
+2 GIVN Лидия Николаевна
+2 SURN Зорина
+1 SEX F
+1 OCCU Старший инженер отдела планирования перевозок грузовой службы
+2 DATE 29 MAY 1946
+2 SOUR @S10@
+3 QUAY 3
+1 EVEN
+2 TYPE Присвоено звание инженер-лейтенанта административной службы
+2 DATE 29 MAY 1946
+2 NOTE Приказ МПС № 444/К. Копия заверена управлением Северо-Донецкой железной дороги.
+2 SOUR @S10@
+3 QUAY 3
+1 FAMC @F5@
+1 FAMS @F4@
+1 NOTE Автор рукописной родословной. Даты рождения и смерти неизвестны.
+0 @I14@ INDI
+1 NAME Николай Егорович /Герасимов/
+2 GIVN Николай Егорович
+2 SURN Герасимов
+2 SOUR @S6@
+3 QUAY 1
+2 SOUR @S9@
+3 QUAY 2
+1 SEX M
+1 BIRT
+2 DATE 1876
+2 SOUR @S6@
+3 QUAY 1
+1 DEAT
+2 DATE BET 1952 AND 1953
+2 PLAC Барнаул, Алтайский край
+2 NOTE Дочь пишет 1952; в рукописи Поляковой А. А. 1953 (52?).
+2 SOUR @S6@
+3 QUAY 1
+2 SOUR @S9@
+3 QUAY 2
+1 OCCU Железнодорожник
+2 NOTE Работал на транспорте 52 года, семья переезжала 54 раза.
+2 SOUR @S9@
+3 QUAY 2
+1 FAMS @F5@
+0 @I15@ INDI
+1 NAME Анна Васильевна /Дмитриева/
+2 GIVN Анна Васильевна
+2 SURN Дмитриева
+2 SOUR @S6@
+3 QUAY 1
+2 SOUR @S9@
+3 QUAY 2
+1 NAME Анна Васильевна /Герасимова/
+2 TYPE married
+2 GIVN Анна Васильевна
+2 SURN Герасимова
+1 SEX F
+1 BIRT
+2 DATE 1885
+2 SOUR @S6@
+3 QUAY 1
+1 DEAT
+2 DATE 1950
+2 PLAC Барнаул, Алтайский край
+2 SOUR @S6@
+3 QUAY 1
+1 FAMC @F6@
+1 FAMS @F5@
+0 @I16@ INDI
+1 NAME Александр Николаевич /Герасимов/
+2 GIVN Александр Николаевич
+2 SURN Герасимов
+2 SOUR @S6@
+3 QUAY 1
+1 SEX M
+1 BIRT
+2 DATE 1906
+2 SOUR @S6@
+3 QUAY 1
+1 FAMC @F5@
+1 NOTE Годы смерти в рукописи неразборчивы: 1950-е – 1970-е.
+0 @I17@ INDI
+1 NAME Василий Александрович /Дмитриев/
+2 GIVN Василий Александрович
+2 SURN Дмитриев
+2 SOUR @S9@
+3 QUAY 2
+2 SOUR @S6@
+3 QUAY 1
+1 SEX M
+1 OCCU Купец 2-й гильдии
+2 PLAC г. Новый Оскол, Курская губерния
+2 NOTE Имел кирпичные и мыльные заводы.
+2 SOUR @S9@
+3 QUAY 2
+1 EVEN
+2 TYPE Конфискация имущества
+2 DATE 1917
+2 PLAC г. Новый Оскол, Курская губерния
+2 NOTE Конфискованы заводы и дом; семье разрешили жить в доме.
+2 SOUR @S9@
+3 QUAY 2
+1 FAMS @F6@
+1 NOTE После смерти жены жил у дочери Анны.
+0 @I18@ INDI
+1 NAME Любовь Павловна //
+2 GIVN Любовь Павловна
+2 SOUR @S6@
+3 QUAY 1
+2 SOUR @S9@
+3 QUAY 2
+1 NAME Любовь Павловна /Дмитриева/
+2 TYPE married
+2 GIVN Любовь Павловна
+2 SURN Дмитриева
+1 SEX F
+1 DEAT
+2 DATE BET 1920 AND 1929
+2 PLAC г. Новый Оскол, Курская губерния
+2 SOUR @S6@
+3 QUAY 1
+1 FAMS @F6@
+1 NOTE Девичья фамилия неизвестна.
+0 @I19@ INDI
+1 NAME Илья Васильевич /Дмитриев/
+2 GIVN Илья Васильевич
+2 SURN Дмитриев
+2 SOUR @S6@
+3 QUAY 1
+1 SEX M
+1 FAMC @F6@
+1 NOTE Старший сын, умер от чахотки.
+0 @I20@ INDI
+1 NAME Александра Васильевна /Дмитриева/
+2 GIVN Александра Васильевна
+2 SURN Дмитриева
+2 SOUR @S9@
+3 QUAY 2
+1 NAME Александра Васильевна /Штейгерр/
+2 TYPE married
+2 GIVN Александра Васильевна
+2 SURN Штейгерр
+1 SEX F
+1 FAMC @F6@
+1 FAMS @F7@
+1 NOTE Жила в Харькове. После смерти мужа вернулась к отцу и вскоре умерла.
+0 @I21@ INDI
+1 NAME /Штейгерр/
+2 SURN Штейгерр
+2 SOUR @S9@
+3 QUAY 2
+1 SEX M
+1 OCCU Управляющий у графа
+2 SOUR @S9@
+3 QUAY 2
+1 FAMS @F7@
+1 NOTE Немец; имя неизвестно. Болел туберкулёзом, умер раньше жены.
+0 @I22@ INDI
+1 NAME Мария Васильевна /Дмитриева/
+2 GIVN Мария Васильевна
+2 SURN Дмитриева
+2 SOUR @S9@
+3 QUAY 2
+1 SEX F
+1 FAMC @F6@
+1 NOTE Окончила гимназию с золотой медалью. Муж – инженер, имя неизвестно, умер в Туле.
+0 @I23@ INDI
+1 NAME Андрей Филиппович /Малетин/
+2 GIVN Андрей Филиппович
+2 SURN Малетин
+2 SOUR @S8@
+3 QUAY 1
+1 SEX M
+1 BIRT
+2 DATE 5 JUL 1912
+2 PLAC с. Прыганка, Крутихинский район, Алтайский край
+2 SOUR @S8@
+3 QUAY 1
+1 DEAT
+2 DATE 24 JAN 1997
+2 PLAC г. Новосибирск
+2 NOTE В рукописи «в возрасте 85 лет»; по датам – 84 полных года.
+2 SOUR @S8@
+3 QUAY 1
+1 EVEN
+2 TYPE Военная служба
+2 NOTE Участник Великой Отечественной войны и войны с Японией, был ранен.
+2 SOUR @S8@
+3 QUAY 1
+1 FAMC @F9@
+1 FAMS @F8@
+0 @I24@ INDI
+1 NAME Мария Сергеевна /Каратаева/
+2 GIVN Мария Сергеевна
+2 SURN Каратаева
+2 SOUR @S7@
+3 QUAY 1
+2 SOUR @S11@
+3 QUAY 1
+1 NAME Мария Сергеевна /Малетина/
+2 TYPE married
+2 GIVN Мария Сергеевна
+2 SURN Малетина
+1 SEX F
+1 BIRT
+2 DATE 7 AUG 1922
+2 SOUR @S11@
+3 QUAY 1
+1 DEAT
+2 DATE 16 DEC 2010
+2 SOUR @S11@
+3 QUAY 1
+1 BURI
+2 PLAC р.п. Чик, Новосибирская область
+2 SOUR @S11@
+3 QUAY 1
+1 RESI
+2 PLAC Барнаул; Иркутск; Новосибирск
+2 SOUR @S11@
+3 QUAY 1
+1 FAMC @F11@
+1 FAMS @F8@
+0 @I25@ INDI
+1 RESN privacy
+1 NAME Юрий Андреевич /Малетин/
+2 GIVN Юрий Андреевич
+2 SURN Малетин
+2 SOUR @S7@
+3 QUAY 1
+2 SOUR @S8@
+3 QUAY 1
+1 SEX M
+1 BIRT
+2 DATE 1954
+2 SOUR @S7@
+3 QUAY 1
+2 SOUR @S8@
+3 QUAY 1
+1 FAMC @F8@
+0 @I26@ INDI
+1 RESN privacy
+1 NAME Надежда //
+2 GIVN Надежда
+2 SOUR @S7@
+3 QUAY 1
+2 SOUR @S8@
+3 QUAY 1
+1 NAME Надежда /Некрасова/
+2 TYPE married
+2 GIVN Надежда
+2 SURN Некрасова
+1 SEX F
+1 BIRT
+2 DATE 1949
+2 SOUR @S7@
+3 QUAY 1
+2 SOUR @S8@
+3 QUAY 1
+1 FAMC @F8@
+2 PEDI adopted
+1 NOTE Приёмная дочь. Фамилия Некрасова на сайте со знаком вопроса.
+0 @I27@ INDI
+1 NAME Филипп Сергеевич /Малетин/
+2 GIVN Филипп Сергеевич
+2 SURN Малетин
+2 SOUR @S1@
+3 QUAY 3
+2 SOUR @S2@
+3 QUAY 3
+2 SOUR @S8@
+3 QUAY 1
+1 SEX M
+1 BIRT
+2 DATE 1868
+2 PLAC с. Прыганка, Крутихинский район, Алтайский край
+2 SOUR @S2@
+3 QUAY 3
+2 SOUR @S8@
+3 QUAY 1
+1 BIRT
+2 DATE 1865
+2 PLAC Томская губерния
+2 NOTE Вариант из дела 1937 г.
+2 SOUR @S1@
+3 QUAY 3
+1 OCCU Крестьянин
+2 DATE 1930
+2 PLAC с. Прыганка, Крутихинский район, Алтайский край
+2 NOTE Неграмотный.
+2 SOUR @S2@
+3 QUAY 3
+1 EVEN
+2 TYPE Арест
+2 DATE 28 APR 1930
+2 PLAC с. Прыганка, Крутихинский район, Алтайский край
+2 SOUR @S2@
+3 QUAY 3
+2 SOUR @S8@
+3 QUAY 1
+1 EVEN
+2 TYPE Приговор
+2 DATE 19 MAY 1930
+2 NOTE Каменский окружной суд с переквалификацией Сибкрайсудом, ст. 58-10: 5 лет ссылки за агитацию против ликвидации кулачества.
+2 SOUR @S2@
+3 QUAY 3
+1 EVEN
+2 TYPE Арест
+2 DATE 29 JUL 1937
+2 PLAC с. Прыганка, Крутихинский район, Алтайский край
+2 SOUR @S1@
+3 QUAY 3
+1 EVEN
+2 TYPE Приговор
+2 DATE 20 AUG 1937
+2 NOTE Тройка УНКВД по Запсибкраю, ст. 58-10: высшая мера наказания.
+2 SOUR @S1@
+3 QUAY 3
+1 DEAT
+2 DATE 27 AUG 1937
+2 NOTE Расстрелян. В рукописи Поляковой А. А. – 26 августа.
+2 SOUR @S1@
+3 QUAY 3
+1 EVEN
+2 TYPE Реабилитация
+2 DATE 25 MAY 1989
+2 NOTE Прокуратура Алтайского края, по делу 1937 г.
+2 SOUR @S1@
+3 QUAY 3
+1 EVEN
+2 TYPE Реабилитация
+2 DATE 21 NOV 2003
+2 NOTE По делу 1930 г.
+2 SOUR @S2@
+3 QUAY 3
+1 FAMS @F9@
+1 NOTE Записи 1865 и 1868 г.р. в книгах памяти объединены как один человек: совпадают ФИО и село, а рукопись даёт 1868 г., репрессию в апреле 1930 г. и расстрел в 1937 г. Окончательно под
+2 CONC твердить могут следственные дела.
+1 NOTE Возможная родня (родство НЕ доказано): Андрей Сергеевич Малетин, 1885 г.р., Прыганка, арестован 26.02.1930, 10 лет; Ефим Сергеевич Малетин, 1882 г.р., Алтайский край, спецпоселени
+2 CONC е в Томской обл., ум. 22.05.1947; Егор Фёдорович Малетин, 1885 г.р., Прыганка, расстрелян 27.08.1937.
+0 @I28@ INDI
+1 NAME Елена Евграфовна //
+2 GIVN Елена Евграфовна
+2 SOUR @S8@
+3 QUAY 1
+1 NAME Елена Евграфовна /Малетина/
+2 TYPE married
+2 GIVN Елена Евграфовна
+2 SURN Малетина
+1 SEX F
+1 DEAT
+2 DATE AFT 1930
+2 PLAC ссылка, Нарымский край
+2 NOTE Умерла в ссылке. Семья погибла в Нарыме.
+2 SOUR @S8@
+3 QUAY 1
+1 FAMS @F9@
+1 NOTE Девичья фамилия неизвестна; отчество на сайте со знаком вопроса.
+0 @I29@ INDI
+1 NAME Фёдор Филиппович /Малетин/
+2 GIVN Фёдор Филиппович
+2 SURN Малетин
+2 SOUR @S8@
+3 QUAY 1
+1 SEX M
+1 RESI
+2 DATE AFT 1945
+2 PLAC г. Николаев, Украина
+2 SOUR @S8@
+3 QUAY 1
+1 FAMC @F9@
+1 FAMS @F10@
+1 NOTE Старший брат Андрея. Были дети.
+0 @I30@ INDI
+1 NAME Мария //
+2 GIVN Мария
+2 SOUR @S8@
+3 QUAY 1
+1 NAME Мария /Малетина/
+2 TYPE married
+2 GIVN Мария
+2 SURN Малетина
+1 SEX F
+1 FAMS @F10@
+0 @I31@ INDI
+1 NAME Сергей Федотович /Каратаев/
+2 GIVN Сергей Федотович
+2 SURN Каратаев
+2 SOUR @S7@
+3 QUAY 1
+2 SOUR @S12@
+3 QUAY 2
+1 SEX M
+1 BIRT
+2 PLAC Самарская губерния
+2 SOUR @S7@
+3 QUAY 1
+2 SOUR @S12@
+3 QUAY 2
+1 DEAT
+2 DATE 1956
+2 PLAC ст. Чик, Новосибирская область
+2 SOUR @S12@
+3 QUAY 2
+1 OCCU Конюх
+2 NOTE По семейному преданию, служил при дворе.
+2 SOUR @S7@
+3 QUAY 1
+1 FAMS @F11@
+0 @I32@ INDI
+1 NAME Татьяна Григорьевна /Афанасьева/
+2 GIVN Татьяна Григорьевна
+2 SURN Афанасьева
+2 SOUR @S7@
+3 QUAY 1
+2 SOUR @S12@
+3 QUAY 2
+1 NAME Татьяна Григорьевна /Каратаева/
+2 TYPE married
+2 GIVN Татьяна Григорьевна
+2 SURN Каратаева
+1 SEX F
+1 BIRT
+2 DATE 1887
+2 PLAC Тимский уезд, Курская губерния
+2 NOTE Название уезда прочитано предположительно («Нимский»/«Тимский»). При рождении в 1887 г. младшую дочь (1939) родила бы примерно в 52 года, так что год стоит проверить.
+2 SOUR @S12@
+3 QUAY 2
+1 BIRT
+2 DATE EST 1890
+2 NOTE Вариант из рукописи, со знаком вопроса.
+2 SOUR @S7@
+3 QUAY 1
+1 DEAT
+2 DATE 1970
+2 PLAC пос. Инской, г. Белово, Кемеровская область
+2 SOUR @S7@
+3 QUAY 1
+2 SOUR @S12@
+3 QUAY 2
+1 FAMS @F11@
+0 @I33@ INDI
+1 NAME Иван Сергеевич /Каратаев/
+2 GIVN Иван Сергеевич
+2 SURN Каратаев
+2 SOUR @S7@
+3 QUAY 1
+2 SOUR @S12@
+3 QUAY 2
+1 SEX M
+1 FAMC @F11@
+1 FAMS @F12@
+0 @I34@ INDI
+1 NAME Прасковья Сергеевна /Каратаева/
+2 GIVN Прасковья Сергеевна
+2 SURN Каратаева
+2 SOUR @S7@
+3 QUAY 1
+2 SOUR @S12@
+3 QUAY 2
+1 NAME Прасковья Сергеевна /Чванникова/
+2 TYPE married
+2 GIVN Прасковья Сергеевна
+2 SURN Чванникова
+1 SEX F
+1 FAMC @F11@
+1 FAMS @F13@
+0 @I35@ INDI
+1 RESN privacy
+1 NAME Александр Сергеевич /Каратаев/
+2 GIVN Александр Сергеевич
+2 SURN Каратаев
+2 SOUR @S7@
+3 QUAY 1
+2 SOUR @S12@
+3 QUAY 2
+1 SEX M
+1 FAMC @F11@
+1 FAMS @F15@
+0 @I36@ INDI
+1 RESN privacy
+1 NAME Николай Сергеевич /Каратаев/
+2 GIVN Николай Сергеевич
+2 SURN Каратаев
+2 SOUR @S7@
+3 QUAY 1
+2 SOUR @S12@
+3 QUAY 2
+1 SEX M
+1 FAMC @F11@
+1 FAMS @F14@
+0 @I37@ INDI
+1 RESN privacy
+1 NAME Анастасия Сергеевна /Каратаева/
+2 GIVN Анастасия Сергеевна
+2 SURN Каратаева
+2 SOUR @S7@
+3 QUAY 1
+2 SOUR @S12@
+3 QUAY 2
+1 SEX F
+1 FAMC @F11@
+1 FAMS @F16@
+0 @I38@ INDI
+1 RESN privacy
+1 NAME Антонина Сергеевна /Каратаева/
+2 GIVN Антонина Сергеевна
+2 SURN Каратаева
+2 SOUR @S7@
+3 QUAY 1
+2 SOUR @S13@
+3 QUAY 2
+1 NAME Антонина Сергеевна /Фотьева/
+2 TYPE married
+2 GIVN Антонина Сергеевна
+2 SURN Фотьева
+1 SEX F
+1 BIRT
+2 DATE 1939
+2 SOUR @S13@
+3 QUAY 2
+1 OCCU Электросварщица
+2 PLAC Мурманск
+2 NOTE Работала на подводных лодках.
+2 SOUR @S13@
+3 QUAY 2
+1 RESI
+2 PLAC Санкт-Петербург
+2 SOUR @S13@
+3 QUAY 2
+1 FAMC @F11@
+1 FAMS @F17@
+1 NOTE На сайте указана также фамилия Мартусявичене.
+0 @I39@ INDI
+1 NAME Мария //
+2 GIVN Мария
+2 SOUR @S7@
+3 QUAY 1
+1 NAME Мария /Каратаева/
+2 TYPE married
+2 GIVN Мария
+2 SURN Каратаева
+1 SEX F
+1 FAMS @F12@
+0 @I40@ INDI
+1 RESN privacy
+1 NAME Виктор /Каратаев/
+2 GIVN Виктор
+2 SURN Каратаев
+2 SOUR @S7@
+3 QUAY 1
+1 SEX M
+1 FAMC @F12@
+0 @I41@ INDI
+1 RESN privacy
+1 NAME Юрий /Каратаев/
+2 GIVN Юрий
+2 SURN Каратаев
+2 SOUR @S7@
+3 QUAY 1
+1 SEX M
+1 FAMC @F12@
+0 @I42@ INDI
+1 NAME Михаил Сергеевич /Чванников/
+2 GIVN Михаил Сергеевич
+2 SURN Чванников
+2 SOUR @S7@
+3 QUAY 1
+1 SEX M
+1 FAMS @F13@
+0 @I43@ INDI
+1 RESN privacy
+1 NAME Валентина /Чванникова/
+2 GIVN Валентина
+2 SURN Чванникова
+2 SOUR @S7@
+3 QUAY 1
+1 SEX F
+1 FAMC @F13@
+0 @I44@ INDI
+1 RESN privacy
+1 NAME Иван /Чванников/
+2 GIVN Иван
+2 SURN Чванников
+2 SOUR @S7@
+3 QUAY 1
+1 SEX M
+1 FAMC @F13@
+0 @I45@ INDI
+1 RESN privacy
+1 NAME Антонина /Чванникова/
+2 GIVN Антонина
+2 SURN Чванникова
+2 SOUR @S7@
+3 QUAY 1
+1 SEX F
+1 FAMC @F13@
+0 @I46@ INDI
+1 RESN privacy
+1 NAME Светлана /Чванникова/
+2 GIVN Светлана
+2 SURN Чванникова
+2 SOUR @S7@
+3 QUAY 1
+1 SEX F
+1 FAMC @F13@
+0 @I47@ INDI
+1 RESN privacy
+1 NAME Вера /Чванникова/
+2 GIVN Вера
+2 SURN Чванникова
+2 SOUR @S7@
+3 QUAY 1
+1 SEX F
+1 FAMC @F13@
+0 @I48@ INDI
+1 RESN privacy
+1 NAME Зоя /Чванникова/
+2 GIVN Зоя
+2 SURN Чванникова
+2 SOUR @S7@
+3 QUAY 1
+1 SEX F
+1 FAMC @F13@
+0 @I49@ INDI
+1 RESN privacy
+1 NAME Александр /Чванников/
+2 GIVN Александр
+2 SURN Чванников
+2 SOUR @S7@
+3 QUAY 1
+1 SEX M
+1 FAMC @F13@
+0 @I50@ INDI
+1 RESN privacy
+1 NAME Антонина //
+2 GIVN Антонина
+2 SOUR @S7@
+3 QUAY 1
+1 NAME Антонина /Каратаева/
+2 TYPE married
+2 GIVN Антонина
+2 SURN Каратаева
+1 SEX F
+1 FAMS @F14@
+0 @I51@ INDI
+1 RESN privacy
+1 NAME Юрий /Каратаев/
+2 GIVN Юрий
+2 SURN Каратаев
+2 SOUR @S7@
+3 QUAY 1
+1 SEX M
+1 FAMC @F14@
+0 @I52@ INDI
+1 RESN privacy
+1 NAME Валерий /Каратаев/
+2 GIVN Валерий
+2 SURN Каратаев
+2 SOUR @S7@
+3 QUAY 1
+1 SEX M
+1 FAMC @F14@
+0 @I53@ INDI
+1 RESN privacy
+1 NAME Зинаида //
+2 GIVN Зинаида
+2 SOUR @S7@
+3 QUAY 1
+1 NAME Зинаида /Каратаева/
+2 TYPE married
+2 GIVN Зинаида
+2 SURN Каратаева
+1 SEX F
+1 FAMS @F15@
+0 @I54@ INDI
+1 RESN privacy
+1 NAME Елена /Каратаева/
+2 GIVN Елена
+2 SURN Каратаева
+2 SOUR @S7@
+3 QUAY 1
+1 SEX F
+1 FAMC @F15@
+0 @I55@ INDI
+1 RESN privacy
+1 NAME Лилия /Каратаева/
+2 GIVN Лилия
+2 SURN Каратаева
+2 SOUR @S7@
+3 QUAY 1
+1 SEX F
+1 FAMC @F15@
+0 @I56@ INDI
+1 RESN privacy
+1 NAME Лариса /Каратаева/
+2 GIVN Лариса
+2 SURN Каратаева
+2 SOUR @S7@
+3 QUAY 1
+1 SEX F
+1 FAMC @F15@
+0 @I57@ INDI
+1 RESN privacy
+1 NAME Владимир //
+2 GIVN Владимир
+2 SOUR @S7@
+3 QUAY 1
+1 SEX M
+1 FAMS @F16@
+0 @I58@ INDI
+1 RESN privacy
+1 NAME Владимир //
+2 GIVN Владимир
+2 SOUR @S7@
+3 QUAY 1
+1 SEX M
+1 FAMC @F16@
+0 @I59@ INDI
+1 RESN privacy
+1 NAME Игорь //
+2 GIVN Игорь
+2 SOUR @S7@
+3 QUAY 1
+1 SEX M
+1 FAMC @F16@
+0 @I60@ INDI
+1 RESN privacy
+1 NAME /Фотьев/
+2 SURN Фотьев
+2 SOUR @S13@
+3 QUAY 2
+1 SEX M
+1 FAMS @F17@
+1 NOTE Имя неизвестно; фамилия по сыну и жене.
+0 @I61@ INDI
+1 RESN privacy
+1 NAME Александр /Фотьев/
+2 GIVN Александр
+2 SURN Фотьев
+2 SOUR @S13@
+3 QUAY 2
+1 SEX M
+1 BIRT
+2 DATE 1959
+2 SOUR @S13@
+3 QUAY 2
+1 FAMC @F17@
+0 @F1@ FAM
+1 HUSB @I1@
+1 WIFE @I2@
+1 SOUR @S6@
+2 QUAY 1
+1 SOUR @S11@
+2 QUAY 1
+0 @F2@ FAM
+1 HUSB @I3@
+1 WIFE @I4@
+1 CHIL @I1@
+1 NOTE Состав семьи выведен из текстов сайта: Николай Фёдорович – дед, Лидия Николаевна Зорина – прабабушка и мать Славы Михайловны.
+1 SOUR @S11@
+2 QUAY 1
+0 @F3@ FAM
+1 HUSB @I5@
+1 WIFE @I6@
+1 CHIL @I7@
+1 CHIL @I8@
+1 CHIL @I9@
+1 CHIL @I10@
+1 CHIL @I3@
+1 CHIL @I11@
+1 SOUR @S4@
+2 QUAY 3
+1 SOUR @S5@
+2 QUAY 3
+0 @F4@ FAM
+1 HUSB @I12@
+1 WIFE @I13@
+1 CHIL @I4@
+1 SOUR @S6@
+2 QUAY 1
+1 SOUR @S11@
+2 QUAY 1
+0 @F5@ FAM
+1 HUSB @I14@
+1 WIFE @I15@
+1 CHIL @I13@
+1 CHIL @I16@
+1 SOUR @S6@
+2 QUAY 1
+1 SOUR @S9@
+2 QUAY 2
+0 @F6@ FAM
+1 HUSB @I17@
+1 WIFE @I18@
+1 CHIL @I19@
+1 CHIL @I20@
+1 CHIL @I22@
+1 CHIL @I15@
+1 NOTE По рукописи Л. Н. Зориной – 3 сына и 3 дочери; по имени известен только сын Илья. Один из сыновей жил и работал в Польше и женился там; не ясно, Илья ли это.
+1 SOUR @S6@
+2 QUAY 1
+1 SOUR @S9@
+2 QUAY 2
+0 @F7@ FAM
+1 HUSB @I21@
+1 WIFE @I20@
+1 SOUR @S9@
+2 QUAY 2
+0 @F8@ FAM
+1 HUSB @I23@
+1 WIFE @I24@
+1 CHIL @I26@
+1 CHIL @I25@
+1 CHIL @I2@
+1 SOUR @S7@
+2 QUAY 1
+1 SOUR @S8@
+2 QUAY 1
+0 @F9@ FAM
+1 HUSB @I27@
+1 WIFE @I28@
+1 CHIL @I29@
+1 CHIL @I23@
+1 NOTE В семье было 5 сыновей и дочь; выжили Андрей и Фёдор. Имена остальных неизвестны.
+1 SOUR @S8@
+2 QUAY 1
+0 @F10@ FAM
+1 HUSB @I29@
+1 WIFE @I30@
+1 SOUR @S8@
+2 QUAY 1
+0 @F11@ FAM
+1 HUSB @I31@
+1 WIFE @I32@
+1 CHIL @I33@
+1 CHIL @I34@
+1 CHIL @I24@
+1 CHIL @I35@
+1 CHIL @I36@
+1 CHIL @I37@
+1 CHIL @I38@
+1 NOTE Порядок детей по подписи на фото; годы рождения большинства неизвестны.
+1 SOUR @S7@
+2 QUAY 1
+1 SOUR @S12@
+2 QUAY 2
+0 @F12@ FAM
+1 HUSB @I33@
+1 WIFE @I39@
+1 CHIL @I40@
+1 CHIL @I41@
+1 SOUR @S7@
+2 QUAY 1
+0 @F13@ FAM
+1 HUSB @I42@
+1 WIFE @I34@
+1 CHIL @I43@
+1 CHIL @I44@
+1 CHIL @I45@
+1 CHIL @I46@
+1 CHIL @I47@
+1 CHIL @I48@
+1 CHIL @I49@
+1 NOTE Состав прочитан по рукописи: 7 детей. На сайте разобрано иначе.
+1 SOUR @S7@
+2 QUAY 1
+0 @F14@ FAM
+1 HUSB @I36@
+1 WIFE @I50@
+1 CHIL @I51@
+1 CHIL @I52@
+1 SOUR @S7@
+2 QUAY 1
+0 @F15@ FAM
+1 HUSB @I35@
+1 WIFE @I53@
+1 CHIL @I54@
+1 CHIL @I55@
+1 CHIL @I56@
+1 SOUR @S7@
+2 QUAY 1
+0 @F16@ FAM
+1 HUSB @I57@
+1 WIFE @I37@
+1 CHIL @I58@
+1 CHIL @I59@
+1 SOUR @S7@
+2 QUAY 1
+0 @F17@ FAM
+1 HUSB @I60@
+1 WIFE @I38@
+1 CHIL @I61@
+1 SOUR @S13@
+2 QUAY 2
+0 @S1@ SOUR
+1 TITL Книга памяти Алтайского края
+1 NOTE База «Мемориала»: https://lists.memo.ru/d21/f255.htm ; т. 3 ч. 2: https://bessmertnybarak.com/books/altaysky_kray_tom_3_2/page-70/
+0 @S2@ SOUR
+1 TITL Книга памяти Новосибирской области, т. 4
+1 NOTE По карточке Открытого списка: https://ru.openlist.wiki/Малетин_Филипп_Сергеевич_(1868)
+0 @S3@ SOUR
+1 TITL Письмо УКГБ по Алтайскому краю Полякову Н. Ф., № 3/п-6 от 23.06.1992
+1 OBJE @M1@
+0 @S4@ SOUR
+1 TITL Справка УКГБ по Алтайскому краю о составе семьи Полякова Ф. С., № 3/п-6 от 23.06.1992
+1 OBJE @M2@
+0 @S5@ SOUR
+1 TITL Справка прокуратуры Алтайского края № 13-1564-95, август 1995
+1 NOTE Ссылается на свидетельство о рождении и архивное уголовное дело № 6676.
+1 OBJE @M3@
+0 @S6@ SOUR
+1 TITL Рукопись Поляковой А. А. «Родословная», лист 1 (линия мужа)
+1 OBJE @M4@
+0 @S7@ SOUR
+1 TITL Рукопись Поляковой А. А. «Родословная», лист 2 (линия матери)
+1 OBJE @M5@
+0 @S8@ SOUR
+1 TITL Рукопись Поляковой А. А. «Родословная», лист 3 (линия отца)
+1 OBJE @M6@
+0 @S9@ SOUR
+1 TITL Рукопись Зориной Л. Н. «Родословная»
+1 OBJE @M7@
+1 OBJE @M8@
+0 @S10@ SOUR
+1 TITL Выписка из приказа МПС СССР № 444/К от 29.05.1946
+1 OBJE @M9@
+0 @S11@ SOUR
+1 TITL Тексты страниц сайта «Семейный архив»
+1 NOTE https://family-archive.pages.dev/
+0 @S12@ SOUR
+1 TITL Подпись на обороте фото Каратаева С. Ф. и Афанасьевой Т. Г.
+1 OBJE @M10@
+1 OBJE @M11@
+0 @S13@ SOUR
+1 TITL Подпись на обороте фото Фотьевой А. С.
+1 OBJE @M12@
+1 OBJE @M13@
+0 @M1@ OBJE
+1 FILE content/post/polyakov-fs/polyakov-fs2.jpeg
+2 FORM jpeg
+2 TITL Письмо УКГБ по Алтайскому краю Полякову Н. Ф., № 3/п-6 от 23.06.1992
+0 @M2@ OBJE
+1 FILE content/post/polyakov-fs/polyakov-fs1.jpeg
+2 FORM jpeg
+2 TITL Справка УКГБ по Алтайскому краю о составе семьи Полякова Ф. С., № 3/п-6 от 23.06.1992
+0 @M3@ OBJE
+1 FILE content/post/polyakov-fs/polyakov-fs3.jpeg
+2 FORM jpeg
+2 TITL Справка прокуратуры Алтайского края № 13-1564-95, август 1995
+0 @M4@ OBJE
+1 FILE content/post/rodoslovnaya/rodoslovnaya-p1.jpeg
+2 FORM jpeg
+2 TITL Рукопись Поляковой А. А. «Родословная», лист 1 (линия мужа)
+0 @M5@ OBJE
+1 FILE content/post/rodoslovnaya/rodoslovnaya-p2.jpeg
+2 FORM jpeg
+2 TITL Рукопись Поляковой А. А. «Родословная», лист 2 (линия матери)
+0 @M6@ OBJE
+1 FILE content/post/rodoslovnaya/rodoslovnaya-p3.jpeg
+2 FORM jpeg
+2 TITL Рукопись Поляковой А. А. «Родословная», лист 3 (линия отца)
+0 @M7@ OBJE
+1 FILE content/post/zorina-ln/zorina2-p1.jpeg
+2 FORM jpeg
+2 TITL Рукопись Зориной Л. Н. «Родословная»
+0 @M8@ OBJE
+1 FILE content/post/zorina-ln/zorina2-p2.jpeg
+2 FORM jpeg
+2 TITL Рукопись Зориной Л. Н. «Родословная»
+0 @M9@ OBJE
+1 FILE content/post/zorina-ln/zorina1.jpeg
+2 FORM jpeg
+2 TITL Выписка из приказа МПС СССР № 444/К от 29.05.1946
+0 @M10@ OBJE
+1 FILE content/post/karataev-sf/1.jpg
+2 FORM jpeg
+2 TITL Подпись на обороте фото Каратаева С. Ф. и Афанасьевой Т. Г.
+0 @M11@ OBJE
+1 FILE content/post/karataev-sf/1back.jpg
+2 FORM jpeg
+2 TITL Подпись на обороте фото Каратаева С. Ф. и Афанасьевой Т. Г.
+0 @M12@ OBJE
+1 FILE content/post/fotyeva-as/0002.jpeg
+2 FORM jpeg
+2 TITL Подпись на обороте фото Фотьевой А. С.
+0 @M13@ OBJE
+1 FILE content/post/fotyeva-as/2back.jpeg
+2 FORM jpeg
+2 TITL Подпись на обороте фото Фотьевой А. С.
+0 TRLR

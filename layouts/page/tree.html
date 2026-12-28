@@ -1,0 +1,21 @@
+{{ define "body-class" }}template-tree{{ end }}
+{{ define "head" }}
+<link rel="stylesheet" href="{{ "tree/family-chart.css" | relURL }}">
+<link rel="stylesheet" href="{{ "tree/tree.css" | relURL }}">
+{{ end }}
+{{ define "main" }}
+<h1 class="tree-title">{{ .Title }}</h1>
+<p class="tree-hint">Нажмите на человека, чтобы перестроить древо вокруг него, или на «Открыть страницу», если она есть. Двигайте мышью, масштаб – колёсиком.</p>
+<div class="tree-tools">
+    <input id="tree-search" list="tree-people" placeholder="Найти человека…" aria-label="Найти человека">
+    <datalist id="tree-people"></datalist>
+    <button id="tree-home" type="button">Все предки</button>
+</div>
+<div id="tree-chart" class="f3 f3-cont" data-json="{{ "tree/family.json" | relURL }}" data-base="{{ "/" | relURL }}"></div>
+<section id="tree-info" class="tree-info" aria-live="polite" hidden></section>
+<noscript>Для просмотра древа нужен JavaScript.</noscript>
+<script src="{{ "tree/d3.min.js" | relURL }}"></script>
+<script src="{{ "tree/family-chart.min.js" | relURL }}"></script>
+<script src="{{ "tree/tree.js" | relURL }}"></script>
+{{ partialCached "footer/footer" . }}
+{{ end }}

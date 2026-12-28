@@ -1,0 +1,42 @@
+.template-tree .main-container { max-width: 1700px; }
+.tree-title { margin: 0; font-size: 2.6rem; color: var(--card-text-color-main); }
+.tree-hint { margin: 0; font-size: 1.5rem; color: var(--card-text-color-secondary); }
+.tree-tools { display: flex; gap: 10px; flex-wrap: wrap; }
+.tree-tools input, .tree-tools button {
+    font: inherit; font-size: 1.5rem; padding: 9px 14px; border: 1px solid var(--card-separator-color);
+    border-radius: 8px; background: var(--card-background); color: var(--card-text-color-main);
+}
+.tree-tools input { flex: 1 1 220px; max-width: 420px; }
+.tree-tools button { cursor: pointer; }
+#tree-chart.f3 {
+    --male-color: #3f6b80; --female-color: #93566a; --genderless-color: #5c6470;
+    --background-color: var(--card-background); --text-color: var(--card-text-color-main);
+    height: 72vh; max-height: none; border-radius: var(--card-border-radius); overflow: hidden;
+    box-shadow: var(--shadow-l1); font-family: inherit;
+}
+#tree-chart .link { stroke: var(--card-text-color-tertiary); }
+#tree-chart .tree-card {
+    width: 200px; min-height: 74px; padding: 9px 12px; border-radius: 8px; color: #fff; font-size: 14px;
+    display: flex; flex-direction: column; justify-content: center; background: var(--genderless-color);
+}
+#tree-chart .card-male .tree-card { background: var(--male-color); }
+#tree-chart .card-female .tree-card { background: var(--female-color); }
+#tree-chart .card-main .tree-card { outline: 3px solid var(--accent-color); outline-offset: 2px; }
+.tree-card b { font-size: 15px; }
+.tree-card small { font-size: 13px; margin-top: 3px; }
+#tree-chart .tree-page { align-self: flex-start; margin-top: 5px; color: #fff; font-size: 13px; font-weight: 600; text-decoration: underline; }
+.tree-info {
+    padding: 24px; border-radius: var(--card-border-radius); background: var(--card-background);
+    box-shadow: var(--shadow-l1); color: var(--card-text-color-main); font-size: 1.6rem; line-height: 1.5;
+}
+.tree-info[hidden] { display: none; }
+.tree-info h2 { margin: 0 0 12px; font-size: 2.2rem; }
+.tree-info dl { display: grid; grid-template-columns: minmax(120px, 230px) 1fr; gap: 8px 18px; margin: 14px 0; }
+.tree-info dt { font-weight: 600; }
+.tree-info dd { margin: 0; overflow-wrap: anywhere; }
+.tree-info small { display: block; font-size: 1.4rem; color: var(--card-text-color-secondary); }
+.tree-info a { color: var(--accent-color); font-weight: 600; }
+@media (max-width: 600px) {
+    .tree-info dl { grid-template-columns: 1fr; gap: 2px; }
+    .tree-info dd { margin-bottom: 10px; }
+}
