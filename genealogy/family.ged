@@ -440,15 +440,32 @@
 2 PLAC с. Прыганка, Крутихинский район, Алтайский край
 2 SOUR @S8@
 3 QUAY 1
+1 EVEN
+2 TYPE Военная служба
+2 NOTE Участник Великой Отечественной войны и войны с Японией, был ранен.
+2 SOUR @S8@
+3 QUAY 1
+1 EVEN
+2 TYPE Призыв
+2 DATE JUL 1941
+2 PLAC Шмаковский РВК, Уссурийская область
+2 SOUR @S14@
+3 QUAY 3
+1 EVEN
+2 TYPE Служба в 10-м дальнебомбардировочном авиаполку
+2 NOTE Старший сержант. 33-я бомбардировочная авиадивизия, 9-я воздушная армия, 1-й Дальневосточный фронт.
+2 SOUR @S14@
+3 QUAY 3
+1 EVEN
+2 TYPE Орден Отечественной войны II степени
+2 DATE 21 FEB 1987
+2 NOTE Дата документа о награждении, № 18.
+2 SOUR @S15@
+3 QUAY 3
 1 DEAT
 2 DATE 24 JAN 1997
 2 PLAC г. Новосибирск
 2 NOTE В рукописи «в возрасте 85 лет»; по датам – 84 полных года.
-2 SOUR @S8@
-3 QUAY 1
-1 EVEN
-2 TYPE Военная служба
-2 NOTE Участник Великой Отечественной войны и войны с Японией, был ранен.
 2 SOUR @S8@
 3 QUAY 1
 1 FAMC @F9@
@@ -1199,6 +1216,14 @@
 1 TITL Подпись на обороте фото Фотьевой А. С.
 1 OBJE @M12@
 1 OBJE @M13@
+0 @S14@ SOUR
+1 TITL Именной список 10 дбап, ЦАМО, ф. 21959, оп. 469526с, д. 4
+1 NOTE Память народа: https://pamyat-naroda.ru/heroes/isp-chelovek_spisok10210906/
+1 OBJE @M14@
+0 @S15@ SOUR
+1 TITL Юбилейная картотека награждений, ЦАМО, шкаф 38, ящик 4
+1 NOTE Память народа: https://pamyat-naroda.ru/heroes/podvig-chelovek_yubileinaya_kartoteka1512264530/
+1 OBJE @M15@
 0 @M1@ OBJE
 1 FILE content/post/polyakov-fs/polyakov-fs2.jpeg
 2 FORM jpeg
@@ -1251,4 +1276,12 @@
 1 FILE content/post/fotyeva-as/2back.jpeg
 2 FORM jpeg
 2 TITL Подпись на обороте фото Фотьевой А. С.
+0 @M14@ OBJE
+1 FILE content/post/maletin-af/10-dbap.png
+2 FORM png
+2 TITL Именной список 10 дбап
+0 @M15@ OBJE
+1 FILE content/post/maletin-af/orden-1987.png
+2 FORM png
+2 TITL Орден Отечественной войны II степени
 0 TRLR
